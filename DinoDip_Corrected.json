@@ -501,10 +501,6 @@
             "chancetodrop": 1.0
           },
           {
-            "dino": "/Game/PrimalEarth/Dinos/Pelagornis/Pela_Character_BP.Pela_Character_BP_C",
-            "chancetodrop": 1.0
-          },
-          {
             "dino": "/Game/PrimalEarth/Dinos/Phiomia/Phiomia_Character_BP.Phiomia_Character_BP_C",
             "chancetodrop": 1.0
           },
@@ -518,10 +514,6 @@
           },
           {
             "dino": "/Game/PrimalEarth/Dinos/Procoptodon/Procoptodon_Character_BP.Procoptodon_Character_BP_C",
-            "chancetodrop": 1.0
-          },
-          {
-            "dino": "/Game/PrimalEarth/Dinos/Ptero/Ptero_Character_BP.Ptero_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
@@ -635,9 +627,25 @@
           {
             "dino": "/TAC_FireAndIce/Content/Venoraptor/Venoraptor_Character_BP_Child.Venoraptor_Character_BP_Child_C",
             "chancetodrop": 1.0
+          },
+          {
+            "dino": "/GreaterSaber/Smilodon_Character_BP.Smilodon_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/GreaterSaber/Snow_Smilodon_Character_BP.Snow_Smilodon_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/FerasTLCs_Megalodon/TLCMegalodon_Character_BP.TLCMegalodon_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/FerasTLCs_Megalodon/Ocean_TLCMegalodon_Character_BP.Ocean_TLCMegalodon_Character_BP_C",
+            "chancetodrop": 1.0
           }
         ],
-        "dipstogive": 156
+        "dipstogive": 158
       },
       {
         "weekforoptions": [
@@ -647,6 +655,10 @@
           },
           {
             "dino": "/PA_Ascension/Dinos/PaleoThyla/Paleo_Thylacoleo_Character_BP.Paleo_Thylacoleo_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/FerasTLCs_Megalodon/GreatMegalodon_Character_BP.GreatMegalodon_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
@@ -667,14 +679,6 @@
           },
           {
             "dino": "/Game/PrimalEarth/Dinos/Arthropluera/Arthro_Character_BP_Aberrant.Arthro_Character_BP_Aberrant_C",
-            "chancetodrop": 1.0
-          },
-          {
-            "dino": "/Game/PrimalEarth/Dinos/Tapejara/Tapejara_Character_BP.Tapejara_Character_BP_C",
-            "chancetodrop": 1.0
-          },
-          {
-            "dino": "/Game/Genesis/Dinos/BiomeVariants/Bog_Tapejara/Bog_Tapejara_Character_BP.Bog_Tapejara_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
@@ -747,14 +751,6 @@
           },
           {
             "dino": "/Edmontonia/Dinos/EdmontoniaAA_Character_BP.EdmontoniaAA_Character_BP_C",
-            "chancetodrop": 1.0
-          },
-          {
-            "dino": "/Game/PrimalEarth/Dinos/Argentavis/Argent_Character_BP.Argent_Character_BP_C",
-            "chancetodrop": 1.0
-          },
-          {
-            "dino": "/Game/Genesis/Dinos/BiomeVariants/Snow_Argentavis/Snow_Argent_Character_BP.Snow_Argent_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
@@ -922,7 +918,7 @@
             "chancetodrop": 1.0
           }
         ],
-        "dipstogive": 70
+        "dipstogive": 67
       },
       {
         "weekforoptions": [
@@ -987,10 +983,6 @@
             "chancetodrop": 1.0
           },
           {
-            "dino": "/Game/PrimalEarth/Dinos/Rhyniognatha/Rhynio_Character_BP.Rhynio_Character_BP_C",
-            "chancetodrop": 1.0
-          },
-          {
             "dino": "/Game/PrimalEarth/Dinos/Tusoteuthis/Tusoteuthis_Character_BP.Tusoteuthis_Character_BP_C",
             "chancetodrop": 1.0
           },
@@ -1004,6 +996,39 @@
           },
           {
             "dino": "/PA_Ascension/Dinos/PaleoHeli/Paleo_Helicoprion_Character_BP.Paleo_Helicoprion_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ptero/Ptero_Character_BP.Ptero_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Pelagornis/Pela_Character_BP.Pela_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Argentavis/Argent_Character_BP.Argent_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Genesis/Dinos/BiomeVariants/Snow_Argentavis/Snow_Argent_Character_BP.Snow_Argent_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Tapejara/Tapejara_Character_BP.Tapejara_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Genesis/Dinos/BiomeVariants/Bog_Tapejara/Bog_Tapejara_Character_BP.Bog_Tapejara_Character_BP_C",
+            "chancetodrop": 1.0
+          }
+        ],
+        "dipstogive": 25
+      },
+      {
+        "weekforoptions": [
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Rhyniognatha/Rhynio_Character_BP.Rhynio_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
@@ -1075,7 +1100,7 @@
             "chancetodrop": 1.0
           }
         ],
-        "dipstogive": 37
+        "dipstogive": 18
       }
     ]
   }
