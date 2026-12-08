@@ -650,11 +650,23 @@
       {
         "weekforoptions": [
           {
+            "dino": "/Game/Packs/TidesOfFortune/Dinos/Paleoctopus/Palaeoctopus_Character_BP.Palaeoctopus_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
             "dino": "/Game/PrimalEarth/Dinos/Thylacoleo/Thylacoleo_Character_BP.Thylacoleo_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
             "dino": "/PA_Ascension/Dinos/PaleoThyla/Paleo_Thylacoleo_Character_BP.Paleo_Thylacoleo_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Simbakubwa/PA_Simba_Character_BP.PA_Simba_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Simbakubwa/Paleo/PA_Paleo_Simba_Character_BP.PA_Paleo_Simba_Character_BP_C",
             "chancetodrop": 1.0
           },
           {
@@ -918,7 +930,7 @@
             "chancetodrop": 1.0
           }
         ],
-        "dipstogive": 67
+        "dipstogive": 70
       },
       {
         "weekforoptions": [
@@ -1101,7 +1113,84 @@
           }
         ],
         "dipstogive": 18
-      }
-    ]
-  }
-}
+      },
+      {
+        "weekforoptions": [
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Empirosaurus/Genesis/PA_Volcano_Empiro_Character_BP.PA_Volcano_Empiro_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Empirosaurus/PA_Empiro_Character_BP.PA_Empiro_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Empirosaurus/Paleo/PA_Paleo_Empiro_Character_BP.PA_Paleo_Empiro_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Empirosaurus/Zombie/PA_Empiro_Character_BP_Corrupted_Zombie.PA_Empiro_Character_BP_Corrupted_Zombie_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Ledumahadi/PA_Ledu_Character_BP.PA_Ledu_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Ledumahadi/Paleo/PA_Paleo_Ledu_Character_BP.PA_Paleo_Ledu_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_Plus_Pack_02/Dinos/Ledumahadi/Valguero/PA_Val_Ledu_Character_BP.PA_Val_Ledu_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_EVO_Pack_01/Dinos/EVO_Giga/Extinction/EVO_Corrupt_Giga_Character_BP.EVO_Corrupt_Giga_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_EVO_Pack_03/Dinos/EVO_Bronto/Zombie/EVO_Bronto_Character_BP_Corrupted_Zombie.EVO_Bronto_Character_BP_Corrupted_Zombie_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_EVO_Pack_03/Dinos/EVO_Therizino/Zombie/EVO_Therizino_Character_BP_Corrupted_Zombie.EVO_Therizino_Character_BP_Corrupted_Zombie_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_EVO_Pack_01/Dinos/EVO_Rex/Zombie/EVO_Rex_Character_BP_Corrupted_Zombie.EVO_Rex_Character_BP_Corrupted_Zombie_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_EVO_Pack_01/Dinos/EVO_Rex/Extinction/EVO_Alpha_Corrupt_Tek_Rex_Character_BP.EVO_Alpha_Corrupt_Tek_Rex_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/PA_EVO_Pack_01/Dinos/EVO_Rex/Extinction/EVO_Corrupt_Rex_Character_BP.EVO_Corrupt_Rex_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Aberration/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Aberration/Dinos/CaveWolf/CaveWolf_Character_BP.CaveWolf_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Male.Xenomorph_Character_BP_Male_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Aberration/Dinos/Nameless/Xenomorph_Character_BP_Male_Tamed.Xenomorph_Character_BP_Male_Tamed_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/Aberration/Dinos/RockDrake/RockDrake_Character_BP.RockDrake_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+            "dino": "/Game/LostColony/Dinos/AngelFox/AngelFox_Character_BP.AngelFox_Character_BP_C",
+            "chancetodrop": 1.0
+          },
+          {
+       ... (3 KB left)
